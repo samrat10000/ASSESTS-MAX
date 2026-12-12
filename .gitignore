@@ -2,3 +2,5 @@
 episodes/*/part*/v*/
 .DS_Store
 Thumbs.db
+
+!audio/**/*.wav
