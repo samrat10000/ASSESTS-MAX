@@ -1,0 +1,4 @@
+# Ep1 render frames (11 GB) stay on disk; too big for GitHub
+episodes/*/part*/v*/
+.DS_Store
+Thumbs.db
